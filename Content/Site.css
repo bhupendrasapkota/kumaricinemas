@@ -1,0 +1,137 @@
+/* Wrapping element */
+.body-content {
+    margin-top: 15px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+/* Set widths on the form inputs since otherwise they're 100% wide */
+input,
+textarea {
+    max-width: 100%;
+}
+
+select {
+    max-width: 100%;
+}
+
+/* Responsive: Portrait tablets and up */
+@media screen and (min-width: 768px) {
+    .body-content {
+        padding: 0;
+    }
+}
+
+/* Kumari Cinemas Custom Styles */
+.page-header {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.page-header h2 {
+    color: #343a40;
+    font-weight: 600;
+}
+
+/* Dashboard Cards */
+.dashboard-card {
+    border: none;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-decoration: none;
+    display: block;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    min-height: 160px;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    text-decoration: none;
+    color: #fff;
+}
+
+.dashboard-card .card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    opacity: 0.9;
+}
+
+.dashboard-card h4 {
+    color: #fff;
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.dashboard-card p {
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 0;
+    font-size: 0.9rem;
+}
+
+/* Basic Form Card Colors */
+.card-users { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+.card-movies { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+.card-theaters { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
+.card-showtimes { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
+.card-tickets { background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); }
+
+/* Complex Report Card Colors */
+.card-report-1 { background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%); }
+.card-report-2 { background: linear-gradient(135deg, #fccb90 0%, #d57eeb 100%); }
+.card-report-3 { background: linear-gradient(135deg, #30cfd0 0%, #330867 100%); }
+
+.form-section {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.form-section h4 {
+    margin-bottom: 15px;
+    color: #343a40;
+}
+
+.btn-action {
+    margin-right: 5px;
+    margin-bottom: 5px;
+}
+
+.gridview-container {
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+.gridview-container table {
+    width: 100%;
+}
+
+.status-label {
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 4px;
+}
+
+.search-section {
+    background-color: #e9ecef;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* CRUD page cards - borderless clean look */
+.card.shadow-sm {
+    border: none;
+    border-radius: 10px;
+}
+
+.card-header {
+    border-radius: 10px 10px 0 0 !important;
+}
